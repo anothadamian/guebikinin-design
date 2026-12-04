@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.env*
+.vercel/
+*.tsbuildinfo
+.DS_Store
+__pycache__/
+test-results/
+playwright-report/
