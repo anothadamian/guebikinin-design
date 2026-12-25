@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "For Naya · From Ken",
-  description: "A navy blue apology letter for Naya, from Ken.",
+  title: "I'm Sorry, Love...",
+  description: "A navy blue apology space to clear the air and share my heart.",
   robots: { index: false, follow: false },
 };
 
