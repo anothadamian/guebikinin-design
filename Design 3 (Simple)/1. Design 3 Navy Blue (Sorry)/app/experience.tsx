@@ -286,7 +286,7 @@ export default function Experience({ letter }: { letter: string }) {
           </div>
 
           <h2 className="question-prompt">
-            {isGiantYes ? "JUST PRESS YES ALREADY 😭 💙" : "Okay... are you still mad at me? 🥺"}
+            {isGiantYes ? "JUST PRESS YES ALREADY 😭 💙" : "will u forgive me? 🥺"}
           </h2>
 
           <div className={`question-actions${isGiantYes ? " is-giant" : ""}`}>
